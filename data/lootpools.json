@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T19:09:31Z",
+ "updated_at": "2026-12-04T19:03:23Z",
  "source": "https://api.wynncraft.com/v3/map/loot-pools",
  "camps": [
   {
@@ -7,20 +7,13 @@
    "internalName": "SCotlCamp1",
    "rewards": [
     {
-     "name": "Oblivion",
+     "name": "Olympic",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "shiny": true,
-     "subType": "dagger",
+     "subType": "relik",
      "shinyTracker": "Deaths"
-    },
-    {
-     "name": "Halcyon",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "wand"
     },
     {
      "name": "Fatal",
@@ -30,33 +23,36 @@
      "subType": "wand"
     },
     {
-     "name": "Green Ward",
-     "type": "WARD",
-     "amount": 1
+     "name": "Restitution",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "spear"
     },
     {
-     "name": "Orange Ward",
-     "type": "WARD",
-     "amount": 1
+     "name": "Stratiformis",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
     },
     {
      "name": "Liquified Emerald",
      "type": "CURRENCY",
-     "amount": 35
+     "amount": 30
+    },
+    {
+     "name": "MOUNT_FOOD sugarcrunchKibble",
+     "type": "ITEM",
+     "amount": 2
     },
     {
      "name": "MOUNT_FOOD heartyKibble3",
      "type": "ITEM",
-     "amount": 3
+     "amount": 2
     },
     {
-     "name": "Echoes of the Lost",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Vulcan",
+     "name": "Wanderer's Purpose",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
@@ -68,8 +64,20 @@
      "tier": "FABLED"
     },
     {
-     "name": "Equites",
+     "name": "Alkali",
      "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Echoes of the Lost",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Syndicate's Tome of Safety I",
+     "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
     },
@@ -80,19 +88,13 @@
      "tier": "FABLED"
     },
     {
-     "name": "Syndicate's Tome of Hospitality I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Axiom",
+     "name": "Second Wind",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Narcissist",
+     "name": "Blossom Haze",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
@@ -104,19 +106,25 @@
      "tier": "FABLED"
     },
     {
-     "name": "Dance Among the Stars",
+     "name": "Ornithopter",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Alizarin",
+     "name": "Asphyxia",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Torrential Tide",
+     "name": "Nepta Floodbringer",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Signal Flare",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -128,32 +136,14 @@
      "tier": "LEGENDARY"
     },
     {
-     "name": "Rewind",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Zero",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Bismuthinite",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
      "name": "Tol Rune",
      "type": "ITEM",
-     "amount": 7
+     "amount": 8
     },
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 10
+     "amount": 7
     },
     {
      "name": "Nii Rune",
@@ -166,89 +156,95 @@
      "amount": 28
     },
     {
-     "name": "\u00a74Broken Galleon's Graveyard Key",
+     "name": "\u00a74Broken Sand-Swept Tomb Key",
      "type": "ITEM",
-     "amount": 3
+     "amount": 4
     },
     {
      "name": "\u00a74Broken Lost Sanctuary Key",
      "type": "ITEM",
-     "amount": 6
+     "amount": 2
     },
     {
-     "name": "One Thousand Voices",
+     "name": "Vacarme",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Mystical Lance",
+     "name": "Snail Leggings",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Missing",
+     "name": "Leictreach Makani",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Snail Boots",
+     "name": "Thermosphere",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Gibyeong",
+     "name": "Desperado",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Screech",
+     "name": "Equinox",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Wybel Horn Spear",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Nerium Great Spear",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Crown of Suzaku",
+     "name": "September",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Black Abyss",
+     "name": "Sleeping Beast",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Grip of the Land",
+     "name": "Nychthemeron",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Bladeguard",
+     "name": "Steel Wool",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Unsheathed Glaive",
+     "name": "Polyphemus",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Silver Bell",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Hirudo",
+     "name": "Sliver",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -268,32 +264,32 @@
      "subType": "spear"
     },
     {
-     "name": "Quetzalcoatl",
+     "name": "Inferno",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "wand"
+     "subType": "dagger"
     },
     {
-     "name": "Spring",
+     "name": "Crusade Sabatons",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "boots"
+    },
+    {
+     "name": "Vengeance",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Freedom",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "subType": "bow"
-    },
-    {
-     "name": "Revolution",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "bow"
-    },
-    {
-     "name": "Fate",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "relik"
     },
     {
      "name": "CORKIAN INSULATOR",
@@ -301,39 +297,25 @@
      "amount": 1
     },
     {
-     "name": "CORKIAN SIMULATOR",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "Green Ward",
-     "type": "WARD",
-     "amount": 1
-    },
-    {
-     "name": "Pink Ward",
-     "type": "WARD",
-     "amount": 1
-    },
-    {
-     "name": "Orange Ward",
-     "type": "WARD",
-     "amount": 1
-    },
-    {
      "name": "Liquified Emerald",
      "type": "CURRENCY",
-     "amount": 47
+     "amount": 26
     },
     {
      "name": "MOUNT_FOOD heartyKibble2",
      "type": "ITEM",
-     "amount": 2
+     "amount": 4
     },
     {
      "name": "MOUNT_FOOD heartyKibble3",
      "type": "ITEM",
-     "amount": 1
+     "amount": 2
+    },
+    {
+     "name": "Minotaur Cabling",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
     },
     {
      "name": "Silk Weaver",
@@ -348,49 +330,43 @@
      "tier": "FABLED"
     },
     {
-     "name": "Minotaur Cabling",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Syndicate's Tome of Care I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
      "name": "Syndicate's Tome of Dividends I",
      "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Melancholia",
+     "name": "Syndicate's Tome of Hospitality I",
+     "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Time Rift",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Blind Thrust",
+     "name": "Trikaya",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Nighthawk",
+     "name": "Ornithopter",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Narcissist",
+     "name": "Axiom",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Frontliner",
+     "name": "Old Keeper's Ring",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -402,13 +378,25 @@
      "tier": "LEGENDARY"
     },
     {
-     "name": "Physalis",
+     "name": "Arbalest",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Crater Print",
+     "name": "Charm of the Tempest",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Nepta Floodbringer",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Zero",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -416,101 +404,101 @@
     {
      "name": "Tol Rune",
      "type": "ITEM",
-     "amount": 9
+     "amount": 5
     },
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 4
-    },
-    {
-     "name": "Nii Rune",
-     "type": "ITEM",
-     "amount": 8
+     "amount": 7
     },
     {
      "name": "Emerald Block",
      "type": "CURRENCY",
-     "amount": 52
+     "amount": 48
     },
     {
-     "name": "\u00a74Broken Undergrowth Ruins Key",
+     "name": "\u00a74Broken Sand-Swept Tomb Key",
      "type": "ITEM",
-     "amount": 3
+     "amount": 4
     },
     {
-     "name": "\u00a74Broken Ice Barrows Key",
+     "name": "\u00a74Broken Underworld Crypt Key",
      "type": "ITEM",
      "amount": 2
     },
     {
-     "name": "Speaker",
+     "name": "\u00a74Broken Decrepit Sewers Key",
+     "type": "ITEM",
+     "amount": 3
+    },
+    {
+     "name": "Diamond Dust",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Marsh Waders",
+     "name": "Infilak",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Sequencer",
+     "name": "Cue Stick",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Lost Soul",
+     "name": "Overload Core",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Missing",
+     "name": "Derecho",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Relfect",
+     "name": "Orient",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Bolter",
+     "name": "Glitchtean",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Screech",
+     "name": "Essence Bastion",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Feedback",
+     "name": "Namazu",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Coat of Byakko",
+     "name": "Glissando",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Myelin",
+     "name": "Nerium Great Spear",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Grip of the Land",
+     "name": "Nimbus",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -522,45 +510,50 @@
    "internalName": "CorkusCamp1",
    "rewards": [
     {
-     "name": "Warchief",
+     "name": "Eschaton",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "shiny": true,
-     "subType": "boots",
-     "shinyTracker": "Boss Altars Won"
+     "subType": "bow",
+     "shinyTracker": "Wars Won"
     },
     {
-     "name": "Quetzalcoatl",
+     "name": "Hero",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "wand"
+     "subType": "spear"
     },
     {
-     "name": "Gaia",
+     "name": "Convergence",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "wand"
+     "subType": "spear"
     },
     {
-     "name": "Stratiformis",
+     "name": "Aftershock",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "bow"
+     "subType": "relik"
     },
     {
-     "name": "Divzer",
+     "name": "Alkatraz",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "bow"
+     "subType": "spear"
     },
     {
-     "name": "CORKIAN INSULATOR",
+     "name": "CORKIAN SIMULATOR",
      "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "Pink Ward",
+     "type": "WARD",
      "amount": 1
     },
     {
@@ -569,9 +562,14 @@
      "amount": 28
     },
     {
+     "name": "MOUNT_FOOD sugarcrunchKibble",
+     "type": "ITEM",
+     "amount": 7
+    },
+    {
      "name": "MOUNT_FOOD heartyKibble2",
      "type": "ITEM",
-     "amount": 6
+     "amount": 2
     },
     {
      "name": "Auxetic Capacitor",
@@ -586,25 +584,19 @@
      "tier": "FABLED"
     },
     {
-     "name": "Gnossis",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
      "name": "Air In A Can",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Valence",
+     "name": "Keeper of Souls",
      "type": "ITEM",
      "amount": 1,
-     "tier": "LEGENDARY"
+     "tier": "FABLED"
     },
     {
-     "name": "Sourscratch",
+     "name": "Cinnamon",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -622,14 +614,32 @@
      "tier": "LEGENDARY"
     },
     {
-     "name": "Syndicate's Tome of Dividends I",
+     "name": "Fluffwind",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Syndicate's Tome of Caution I",
      "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Syndicate's Tome of Hospitality I",
+     "name": "Syndicate's Tome of Care I",
      "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Nighthawk",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Dance Among the Stars",
+     "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
@@ -640,37 +650,13 @@
      "tier": "FABLED"
     },
     {
-     "name": "Melancholia",
+     "name": "Bismuthinite",
      "type": "ITEM",
      "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Plasma Battery",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Welder Cannon",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
+     "tier": "LEGENDARY"
     },
     {
      "name": "Booster Plate",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Outrage",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Inferna Flamewreath",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -682,7 +668,19 @@
      "tier": "LEGENDARY"
     },
     {
-     "name": "Leo",
+     "name": "Outrage",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Sagittarius",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Conflagrate",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -690,94 +688,89 @@
     {
      "name": "Tol Rune",
      "type": "ITEM",
-     "amount": 1
+     "amount": 2
     },
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 11
+     "amount": 7
     },
     {
      "name": "Nii Rune",
      "type": "ITEM",
-     "amount": 24
+     "amount": 4
     },
     {
      "name": "Emerald Block",
      "type": "CURRENCY",
-     "amount": 40
+     "amount": 30
     },
     {
-     "name": "\u00a74Broken Lost Sanctuary Key",
+     "name": "\u00a74Broken Sand-Swept Tomb Key",
      "type": "ITEM",
-     "amount": 1
+     "amount": 6
     },
     {
-     "name": "\u00a74Broken Underworld Crypt Key",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "\u00a74Broken Ice Barrows Key",
+     "name": "\u00a74Broken Galleon's Graveyard Key",
      "type": "ITEM",
      "amount": 3
     },
     {
-     "name": "Wybel Fluff Bow",
+     "name": "Bete Noire",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Windshear",
+     "name": "Equinox",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Doubt",
+     "name": "Coiled Briar",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Crwth",
+     "name": "Bottled Sky",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Cadence",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Seagazer",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Enduzskam",
+     "name": "Squid Anklet",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Shadow Flame",
+     "name": "Shining Stave",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Hammer of the Forge",
+     "name": "Pro Tempore",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Skywatcher",
+     "name": "Mountaintop",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Valkyrie",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Hysteria",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -789,61 +782,61 @@
    "internalName": "MHCamp1",
    "rewards": [
     {
-     "name": "Halcyon",
+     "name": "Hero",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "shiny": true,
-     "subType": "wand",
+     "subType": "spear",
      "shinyTracker": "Dungeons Won"
     },
     {
-     "name": "Inferno",
+     "name": "Freedom",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "dagger"
+     "subType": "bow"
     },
     {
-     "name": "Pure",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "wand"
-    },
-    {
-     "name": "Toxoplasmosis",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "relik"
-    },
-    {
-     "name": "Hero",
+     "name": "Apocalypse",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "subType": "spear"
     },
     {
-     "name": "Orange Ward",
-     "type": "WARD",
-     "amount": 1
+     "name": "Architect",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Immolation",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "relik"
+    },
+    {
+     "name": "CORKIAN INSULATOR",
+     "type": "ITEM",
+     "amount": 2
     },
     {
      "name": "Liquified Emerald",
      "type": "CURRENCY",
-     "amount": 45
+     "amount": 52
     },
     {
-     "name": "MOUNT_FOOD sugarcrunchKibble2",
+     "name": "MOUNT_FOOD heartyKibble3",
      "type": "ITEM",
-     "amount": 3
+     "amount": 1
     },
     {
      "name": "MOUNT_FOOD heartyKibble2",
      "type": "ITEM",
-     "amount": 2
+     "amount": 3
     },
     {
      "name": "Bloodborne",
@@ -858,249 +851,7 @@
      "tier": "FABLED"
     },
     {
-     "name": "Syndicate's Tome of Caution I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
      "name": "Syndicate's Tome of Dividends I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Possession",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Dance Among the Stars",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Legion",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Volatility",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Asphyxia",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Consolidate",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Steamjet Walkers",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Procrastination",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Quinque",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Tol Rune",
-     "type": "ITEM",
-     "amount": 4
-    },
-    {
-     "name": "Uth Rune",
-     "type": "ITEM",
-     "amount": 10
-    },
-    {
-     "name": "Emerald Block",
-     "type": "CURRENCY",
-     "amount": 28
-    },
-    {
-     "name": "\u00a74Broken Infested Pit Key",
-     "type": "ITEM",
-     "amount": 5
-    },
-    {
-     "name": "\u00a74Broken Decrepit Sewers Key",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "\u00a74Broken Sand-Swept Tomb Key",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "Canary",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Unholy Covenant",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Hamsey's Brilliance",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Neutrino",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Voidlight",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Ceramic Shell Greaves",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Slumber",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Octahedron",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Caldera",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "White-Hot Leggings",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Patchwork",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    }
-   ]
-  },
-  {
-   "name": "Sky Islands Exploration",
-   "internalName": "SKYCamp1",
-   "rewards": [
-    {
-     "name": "Ascendancy",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "shiny": true,
-     "subType": "spear",
-     "shinyTracker": "Players Killed"
-    },
-    {
-     "name": "Dawnbreak",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "boots"
-    },
-    {
-     "name": "Ascendancy",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "spear"
-    },
-    {
-     "name": "Grandmother",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "bow"
-    },
-    {
-     "name": "Thrundacrack",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "spear"
-    },
-    {
-     "name": "CORKIAN SIMULATOR",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "Orange Ward",
-     "type": "WARD",
-     "amount": 3
-    },
-    {
-     "name": "Liquified Emerald",
-     "type": "CURRENCY",
-     "amount": 42
-    },
-    {
-     "name": "MOUNT_FOOD sugarcrunchKibble",
-     "type": "ITEM",
-     "amount": 8
-    },
-    {
-     "name": "MOUNT_FOOD heartyKibble3",
-     "type": "ITEM",
-     "amount": 3
-    },
-    {
-     "name": "Contrail Shock",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Tremorcaller",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Syndicate's Tome of Hospitality I",
      "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
@@ -1112,7 +863,13 @@
      "tier": "FABLED"
     },
     {
-     "name": "Narcissist",
+     "name": "Blind Thrust",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Blossom Haze",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
@@ -1124,37 +881,302 @@
      "tier": "FABLED"
     },
     {
-     "name": "Rhythm of the Seasons",
+     "name": "Platonic Ideal",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Unravel",
+     "name": "Rekkr",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Pandemonium",
+     "name": "Morrowind",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Ex Nihilo",
+     "name": "Xenotransplantation",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Gemini",
+     "name": "Terra's Mold",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Aries",
+     "name": "Return to Ether",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Tol Rune",
+     "type": "ITEM",
+     "amount": 5
+    },
+    {
+     "name": "Uth Rune",
+     "type": "ITEM",
+     "amount": 10
+    },
+    {
+     "name": "Emerald Block",
+     "type": "CURRENCY",
+     "amount": 8
+    },
+    {
+     "name": "\u00a74Broken Ice Barrows Key",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "\u00a74Broken Sand-Swept Tomb Key",
+     "type": "ITEM",
+     "amount": 4
+    },
+    {
+     "name": "Albedo",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Wybel Horn Spear",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Praesidium",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "King of Hearts",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Silver",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Wind Mimic",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Drowned Pride",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Leaning Log",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Brocach",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Sleeping Beast",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Pass Band",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Susurrus",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Behemoth",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    }
+   ]
+  },
+  {
+   "name": "Sky Islands Exploration",
+   "internalName": "SKYCamp1",
+   "rewards": [
+    {
+     "name": "Az",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "shiny": true,
+     "subType": "bow",
+     "shinyTracker": "Boss Altars Won"
+    },
+    {
+     "name": "Archangel",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Ignis",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
+    },
+    {
+     "name": "Nullification",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Revolution",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
+    },
+    {
+     "name": "Idol",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "spear"
+    },
+    {
+     "name": "CORKIAN INSULATOR",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "CORKIAN SIMULATOR",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "Orange Ward",
+     "type": "WARD",
+     "amount": 3
+    },
+    {
+     "name": "Liquified Emerald",
+     "type": "CURRENCY",
+     "amount": 43
+    },
+    {
+     "name": "MOUNT_FOOD sugarcrunchKibble2",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "MOUNT_FOOD nosweatNuggets",
+     "type": "ITEM",
+     "amount": 8
+    },
+    {
+     "name": "MOUNT_FOOD heartyKibble3",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "MOUNT_FOOD heartyKibble2",
+     "type": "ITEM",
+     "amount": 6
+    },
+    {
+     "name": "Propeller Hat",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Hurricane Recurve",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Syndicate's Tome of Dividends I",
+     "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Syndicate's Tome of Care I",
+     "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Platonic Ideal",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Time Rift",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Trikaya",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Cardiac Arrest",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Inferna Flamewreath",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Kalorite Jewel",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Zephra Shredder",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Tidebinder",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -1167,70 +1189,89 @@
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 13
+     "amount": 4
     },
     {
      "name": "Nii Rune",
      "type": "ITEM",
-     "amount": 14
+     "amount": 8
     },
     {
      "name": "Emerald Block",
      "type": "CURRENCY",
-     "amount": 30
+     "amount": 34
     },
     {
      "name": "\u00a74Broken Infested Pit Key",
      "type": "ITEM",
-     "amount": 4
+     "amount": 3
     },
     {
-     "name": "\u00a74Broken Sand-Swept Tomb Key",
+     "name": "\u00a74Broken Decrepit Sewers Key",
      "type": "ITEM",
-     "amount": 4
+     "amount": 5
     },
     {
-     "name": "\u00a74Broken Lost Sanctuary Key",
+     "name": "\u00a74Broken Galleon's Graveyard Key",
      "type": "ITEM",
-     "amount": 1
+     "amount": 2
     },
     {
-     "name": "\u00a74Broken Underworld Crypt Key",
-     "type": "ITEM",
-     "amount": 4
-    },
-    {
-     "name": "Silver",
+     "name": "Exhaustion",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Leviathan",
+     "name": "Phantasmagoria",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Nuance",
+     "name": "Coiled Briar",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Windshear",
+     "name": "Drop of Void",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Vacarme",
+     "name": "Soul Signal",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Sensory Deprivation",
+     "name": "Apophenia",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Lonesome",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Magnetism",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Misalignment",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Drumstick",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -1242,31 +1283,7 @@
      "tier": "UNIQUE"
     },
     {
-     "name": "Leaning Log",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Malintent",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Sano's Care",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Dreamquake",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Bylvis' Pitchfork",
+     "name": "Photon Projector",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -1284,49 +1301,54 @@
      "tier": "MYTHIC",
      "shiny": true,
      "subType": "spear",
-     "shinyTracker": "Boss Altars Won"
+     "shinyTracker": "Dungeons Won"
     },
     {
-     "name": "Monster",
+     "name": "Guardian",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "wand"
+     "subType": "spear"
     },
     {
-     "name": "Toxoplasmosis",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "relik"
-    },
-    {
-     "name": "Oblivion",
+     "name": "Cataclysm",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "subType": "dagger"
     },
     {
-     "name": "Absolution",
+     "name": "Thrundacrack",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "spear"
+    },
+    {
+     "name": "Weathered",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Aftershock",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "subType": "relik"
     },
     {
-     "name": "Warchief",
+     "name": "Archangel",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "boots"
+     "subType": "dagger"
     },
     {
-     "name": "Warp",
+     "name": "CORKIAN INSULATOR",
      "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "wand"
+     "amount": 1
     },
     {
      "name": "CORKIAN SIMULATOR",
@@ -1341,12 +1363,34 @@
     {
      "name": "Liquified Emerald",
      "type": "CURRENCY",
-     "amount": 34
+     "amount": 30
     },
     {
-     "name": "MOUNT_FOOD heartyKibble2",
+     "name": "MOUNT_FOOD sugarcrunchKibble",
      "type": "ITEM",
-     "amount": 3
+     "amount": 4
+    },
+    {
+     "name": "MOUNT_FOOD nosweatNuggets",
+     "type": "ITEM",
+     "amount": 4
+    },
+    {
+     "name": "MOUNT_FOOD heartyKibble3",
+     "type": "ITEM",
+     "amount": 4
+    },
+    {
+     "name": "Briars' Embrace",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Marionette",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
     },
     {
      "name": "Empyreal Emberplate",
@@ -1361,32 +1405,26 @@
      "tier": "FABLED"
     },
     {
-     "name": "Cytotoxic Striders",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Pyrrhic Respite",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
      "name": "Azeotrope",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Syndicate's Tome of Care I",
+     "name": "Syndicate's Tome of Dividends I",
      "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Syndicate's Tome of Hospitality I",
+     "name": "Syndicate's Tome of Caution I",
      "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Baleful Blizzard",
+     "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
@@ -1397,49 +1435,49 @@
      "tier": "FABLED"
     },
     {
-     "name": "Time Rift",
+     "name": "Bountiful Harvest",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Tactician",
+     "name": "Beatdown",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Inexorable",
+     "name": "Substrate",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Satellite",
+     "name": "Nepta Floodbringer",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Kaze",
+     "name": "Aquarius",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Rekkr",
+     "name": "Symphonie Fantastique",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Return to Ether",
+     "name": "Machinations",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Petal Blade",
+     "name": "Taurus",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -1447,27 +1485,17 @@
     {
      "name": "Tol Rune",
      "type": "ITEM",
-     "amount": 7
+     "amount": 2
     },
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 3
-    },
-    {
-     "name": "Nii Rune",
-     "type": "ITEM",
-     "amount": 14
+     "amount": 12
     },
     {
      "name": "Emerald Block",
      "type": "CURRENCY",
-     "amount": 46
-    },
-    {
-     "name": "\u00a74Broken Decrepit Sewers Key",
-     "type": "ITEM",
-     "amount": 3
+     "amount": 26
     },
     {
      "name": "\u00a74Broken Ice Barrows Key",
@@ -1475,84 +1503,101 @@
      "amount": 2
     },
     {
-     "name": "\u00a74Broken Infested Pit Key",
+     "name": "\u00a74Broken Galleon's Graveyard Key",
      "type": "ITEM",
      "amount": 2
     },
     {
-     "name": "Darkened Mind",
+     "name": "\u00a74Broken Sand-Swept Tomb Key",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "Sigil of Persistence",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Liminal Strides",
+     "name": "Mixed Signals",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Arcane Parasite",
+     "name": "Solidarity Antique",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Shimmersight",
+     "name": "Dragon Dance",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Dark Channeler",
+     "name": "Dionaea",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Noble Phantasm",
+     "name": "Darksteel Ring",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Silkweb Mail",
+     "name": "Menara",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Solemnitude",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Flabbergast",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Volcano",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Awakening",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Hell's Scream",
+     "name": "Sinistra Lance",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
      "name": "Tornado",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Trusty Scythe",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Unifier",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Omnistone",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Crestfallen",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Survivor's Guilt",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Nether's Reach",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
@@ -1564,55 +1609,41 @@
    "internalName": "WFrumaCamp1",
    "rewards": [
     {
-     "name": "Warp",
+     "name": "Cataclysm",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "shiny": true,
-     "subType": "wand",
-     "shinyTracker": "Raids Won"
+     "subType": "dagger",
+     "shinyTracker": "Wars Won"
     },
     {
-     "name": "Revolution",
+     "name": "Riptide",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "wand"
+    },
+    {
+     "name": "Ignis",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
      "subType": "bow"
     },
     {
-     "name": "Guardian",
+     "name": "Fate",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "spear"
+     "subType": "relik"
     },
     {
-     "name": "Architect",
+     "name": "Singularity",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "dagger"
-    },
-    {
-     "name": "Az",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "bow"
-    },
-    {
-     "name": "Stratiformis",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "bow"
-    },
-    {
-     "name": "Restitution",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "spear"
+     "subType": "wand"
     },
     {
      "name": "Discoverer",
@@ -1622,11 +1653,25 @@
      "subType": "chestplate"
     },
     {
-     "name": "Nullification",
+     "name": "Moontower",
      "type": "ITEM",
      "amount": 1,
      "tier": "MYTHIC",
-     "subType": "dagger"
+     "subType": "boots"
+    },
+    {
+     "name": "Spring",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
+    },
+    {
+     "name": "Thrundacrack",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "spear"
     },
     {
      "name": "CORKIAN INSULATOR",
@@ -1634,25 +1679,19 @@
      "amount": 1
     },
     {
-     "name": "Orange Ward",
-     "type": "WARD",
-     "amount": 1
+     "name": "CORKIAN SIMULATOR",
+     "type": "ITEM",
+     "amount": 2
     },
     {
-     "name": "Pink Ward",
+     "name": "Orange Ward",
      "type": "WARD",
-     "amount": 1
+     "amount": 2
     },
     {
      "name": "Liquified Emerald",
      "type": "CURRENCY",
-     "amount": 42
-    },
-    {
-     "name": "Ashes to Ashes",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
+     "amount": 43
     },
     {
      "name": "Dissenter's Refuge",
@@ -1661,17 +1700,319 @@
      "tier": "FABLED"
     },
     {
-     "name": "MOUNT_FOOD sugarcrunchKibble2",
+     "name": "MOUNT_FOOD nosweatNuggets",
      "type": "ITEM",
-     "amount": 3
+     "amount": 4
     },
     {
      "name": "MOUNT_FOOD heartyKibble2",
      "type": "ITEM",
+     "amount": 7
+    },
+    {
+     "name": "Syndicate's Tome of Caution I",
+     "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Syndicate's Tome of Safety I",
+     "type": "TOME",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Heart of Shadow",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Tectonics",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Ahriman",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Ego",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Perfidy",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Charlatan",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Gambler's Ruin",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Thunderhead",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Palimpsest",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Ek Rune",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "Tol Rune",
+     "type": "ITEM",
+     "amount": 6
+    },
+    {
+     "name": "Uth Rune",
+     "type": "ITEM",
+     "amount": 9
+    },
+    {
+     "name": "Nii Rune",
+     "type": "ITEM",
+     "amount": 8
+    },
+    {
+     "name": "Emerald Block",
+     "type": "CURRENCY",
+     "amount": 40
+    },
+    {
+     "name": "\u00a74Broken Decrepit Sewers Key",
+     "type": "ITEM",
+     "amount": 4
+    },
+    {
+     "name": "\u00a74Broken Infested Pit Key",
+     "type": "ITEM",
      "amount": 3
     },
     {
-     "name": "Syndicate's Tome of Care I",
+     "name": "\u00a74Broken Undergrowth Ruins Key",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "\u00a74Broken Lost Sanctuary Key",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "Morning Dew",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Ad Fulgem",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Revision",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Cleanser",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Necessity",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Basaltic Rain",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "RARE"
+    },
+    {
+     "name": "Moribund",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Warming Solace",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Dreary Skies",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Corrosive Smog",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Evasion",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Static Snow",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    },
+    {
+     "name": "Devilchain Link",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "UNIQUE"
+    }
+   ]
+  },
+  {
+   "name": "The Fruma Foray (East)",
+   "internalName": "EFrumaCamp1",
+   "rewards": [
+    {
+     "name": "Hadal",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "shiny": true,
+     "subType": "relik",
+     "shinyTracker": "Guild Raids Won"
+    },
+    {
+     "name": "Revenant",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "boots"
+    },
+    {
+     "name": "Singularity",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "wand"
+    },
+    {
+     "name": "Grimtrap",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "dagger"
+    },
+    {
+     "name": "Toxoplasmosis",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "relik"
+    },
+    {
+     "name": "Transfiguration",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "relik"
+    },
+    {
+     "name": "Pure",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "wand"
+    },
+    {
+     "name": "Ignis",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
+    },
+    {
+     "name": "Grandmother",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "MYTHIC",
+     "subType": "bow"
+    },
+    {
+     "name": "CORKIAN INSULATOR",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "Pink Ward",
+     "type": "WARD",
+     "amount": 1
+    },
+    {
+     "name": "Green Ward",
+     "type": "WARD",
+     "amount": 1
+    },
+    {
+     "name": "Liquified Emerald",
+     "type": "CURRENCY",
+     "amount": 47
+    },
+    {
+     "name": "MOUNT_FOOD sugarcrunchKibble2",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "MOUNT_FOOD heartyKibble3",
+     "type": "ITEM",
+     "amount": 1
+    },
+    {
+     "name": "Astrolabe",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Firebomb",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Syndicate's Tome of Hospitality I",
      "type": "TOME",
      "amount": 1,
      "tier": "FABLED"
@@ -1683,43 +2024,55 @@
      "tier": "FABLED"
     },
     {
-     "name": "Beatdown",
+     "name": "Spectral Psalm",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Siege Vent",
+     "name": "Scattered Psyche",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Picaresque",
+     "name": "Possession",
      "type": "ITEM",
      "amount": 1,
      "tier": "FABLED"
     },
     {
-     "name": "Sea of Fire",
+     "name": "Frondescere",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "FABLED"
+    },
+    {
+     "name": "Astral Grief",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Zen",
+     "name": "Phanerozoic",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Claustropelia",
+     "name": "Renegade",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
     },
     {
-     "name": "Firewall",
+     "name": "Occultation",
+     "type": "ITEM",
+     "amount": 1,
+     "tier": "LEGENDARY"
+    },
+    {
+     "name": "Clandestine",
      "type": "ITEM",
      "amount": 1,
      "tier": "LEGENDARY"
@@ -1733,17 +2086,17 @@
     {
      "name": "Ek Rune",
      "type": "ITEM",
-     "amount": 3
+     "amount": 4
     },
     {
      "name": "Tol Rune",
      "type": "ITEM",
-     "amount": 2
+     "amount": 4
     },
     {
      "name": "Uth Rune",
      "type": "ITEM",
-     "amount": 13
+     "amount": 14
     },
     {
      "name": "Nii Rune",
@@ -1753,296 +2106,7 @@
     {
      "name": "Emerald Block",
      "type": "CURRENCY",
-     "amount": 26
-    },
-    {
-     "name": "\u00a74Broken Decrepit Sewers Key",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "\u00a74Broken Ice Barrows Key",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "Trigger-Happy",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Blastcrystal Chain",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Frost Stake",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Eleemosynary",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Rogue",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Beguiling Malice",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Dragon's Breath",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "RARE"
-    },
-    {
-     "name": "Ego Blitz",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Warped Thought",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Stunlock",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Trial By Fire",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Tranquility",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    },
-    {
-     "name": "Drown",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "UNIQUE"
-    }
-   ]
-  },
-  {
-   "name": "The Fruma Foray (East)",
-   "internalName": "EFrumaCamp1",
-   "rewards": [
-    {
-     "name": "Boreal",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "shiny": true,
-     "subType": "boots",
-     "shinyTracker": "Players Killed"
-    },
-    {
-     "name": "Sunstar",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "relik"
-    },
-    {
-     "name": "Oblivion",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "dagger"
-    },
-    {
-     "name": "Immolation",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "relik"
-    },
-    {
-     "name": "Moontower",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "boots"
-    },
-    {
-     "name": "Archangel",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "dagger"
-    },
-    {
-     "name": "Grandmother",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "bow"
-    },
-    {
-     "name": "Cataclysm",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "MYTHIC",
-     "subType": "dagger"
-    },
-    {
-     "name": "CORKIAN SIMULATOR",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "Pink Ward",
-     "type": "WARD",
-     "amount": 1
-    },
-    {
-     "name": "Liquified Emerald",
-     "type": "CURRENCY",
-     "amount": 51
-    },
-    {
-     "name": "MOUNT_FOOD sugarcrunchKibble",
-     "type": "ITEM",
-     "amount": 2
-    },
-    {
-     "name": "MOUNT_FOOD heartyKibble2",
-     "type": "ITEM",
-     "amount": 3
-    },
-    {
-     "name": "MOUNT_FOOD heartyKibble3",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "Dawn Chaser",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Astrolabe",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Syndicate's Tome of Dividends I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Syndicate's Tome of Safety I",
-     "type": "TOME",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Scattered Psyche",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Impatience",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "The Peak",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "FABLED"
-    },
-    {
-     "name": "Hydrotoxemia",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Nova",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Prosopagnosia",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Nexus",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Ode to Nothing",
-     "type": "ITEM",
-     "amount": 1,
-     "tier": "LEGENDARY"
-    },
-    {
-     "name": "Ek Rune",
-     "type": "ITEM",
-     "amount": 4
-    },
-    {
-     "name": "Tol Rune",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "Uth Rune",
-     "type": "ITEM",
-     "amount": 14
-    },
-    {
-     "name": "Emerald Block",
-     "type": "CURRENCY",
-     "amount": 26
-    },
-    {
-     "name": "\u00a74Broken Sand-Swept Tomb Key",
-     "type": "ITEM",
-     "amount": 4
-    },
-    {
-     "name": "\u00a74Broken Underworld Crypt Key",
-     "type": "ITEM",
-     "amount": 1
-    },
-    {
-     "name": "\u00a74Broken Ice Barrows Key",
-     "type": "ITEM",
-     "amount": 3
+     "amount": 28
     },
     {
      "name": "\u00a74Broken Galleon's Graveyard Key",
@@ -2050,73 +2114,83 @@
      "amount": 2
     },
     {
-     "name": "Brute",
+     "name": "\u00a74Broken Undergrowth Ruins Key",
+     "type": "ITEM",
+     "amount": 2
+    },
+    {
+     "name": "\u00a74Broken Lost Sanctuary Key",
+     "type": "ITEM",
+     "amount": 4
+    },
+    {
+     "name": "Expertise",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Industry",
+     "name": "Paralogism",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Verdant Branch",
+     "name": "Hydraulic",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Rotten Feast",
+     "name": "Risk-Averse",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Polyhedra",
+     "name": "Ad Fulgem",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Snow Veil",
+     "name": "Petal Wristlet",
      "type": "ITEM",
      "amount": 1,
      "tier": "RARE"
     },
     {
-     "name": "Stolen Valor",
+     "name": "Pendulum",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Flashflood",
+     "name": "Trusty Scythe",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Atomizer",
+     "name": "Unifier",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Dark Mirage",
+     "name": "Omnistone",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Inferno Fissure",
+     "name": "Ramping Current",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
     },
     {
-     "name": "Insomniac",
+     "name": "Rosebush",
      "type": "ITEM",
      "amount": 1,
      "tier": "UNIQUE"
