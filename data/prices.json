@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:59:22Z",
+ "updated_at": "2026-12-16T08:46:07Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Apocalypse": {
@@ -14,9 +14,9 @@
    "unidentified_lowest_price": 1040793,
    "lowest_price": 270008,
    "unidentified_average_p50_ema_price": 1349877.12,
-   "average_p50_ema_price": 3044143.69,
+   "average_p50_ema_price": 3040253.81,
    "unidentified_count": 142,
-   "total_count": 439
+   "total_count": 442
   },
   "Ascendancy": {
    "unidentified_lowest_price": 1042063,
@@ -32,7 +32,7 @@
    "unidentified_average_p50_ema_price": 582523.84,
    "average_p50_ema_price": 657260.85,
    "unidentified_count": 54,
-   "total_count": 163
+   "total_count": 165
   },
   "Boreal": {
    "unidentified_lowest_price": 396574,
@@ -60,15 +60,15 @@
    "lowest_price": 770440,
    "average_p50_ema_price": 977943.95,
    "unidentified_count": 0,
-   "total_count": 2709
+   "total_count": 2711
   },
   "Crusade Sabatons": {
    "unidentified_lowest_price": 288400,
    "lowest_price": 31500,
    "unidentified_average_p50_ema_price": 659308.9,
-   "average_p50_ema_price": 598274.38,
+   "average_p50_ema_price": 596165.01,
    "unidentified_count": 223,
-   "total_count": 527
+   "total_count": 529
   },
   "Discoverer": {
    "unidentified_lowest_price": 275251,
@@ -88,9 +88,9 @@
   },
   "Green Ward": {
    "lowest_price": 810024,
-   "average_p50_ema_price": 1104979.31,
+   "average_p50_ema_price": 1106450.81,
    "unidentified_count": 0,
-   "total_count": 746
+   "total_count": 753
   },
   "Guardian": {
    "unidentified_lowest_price": 825753,
@@ -120,9 +120,9 @@
    "unidentified_lowest_price": 157500,
    "lowest_price": 64512,
    "unidentified_average_p50_ema_price": 568261.4,
-   "average_p50_ema_price": 381384.24,
+   "average_p50_ema_price": 381620.86,
    "unidentified_count": 69,
-   "total_count": 405
+   "total_count": 406
   },
   "Idol": {
    "unidentified_lowest_price": 1134034,
@@ -182,9 +182,9 @@
   },
   "Orange Ward": {
    "lowest_price": 551050,
-   "average_p50_ema_price": 653239.09,
+   "average_p50_ema_price": 653465.09,
    "unidentified_count": 0,
-   "total_count": 754
+   "total_count": 756
   },
   "Pink Ward": {
    "lowest_price": 1155000,
@@ -195,10 +195,10 @@
   "Quetzalcoatl": {
    "unidentified_lowest_price": 315000,
    "lowest_price": 67502,
-   "unidentified_average_p50_ema_price": 631085.57,
+   "unidentified_average_p50_ema_price": 628981.57,
    "average_p50_ema_price": 406552.22,
-   "unidentified_count": 105,
-   "total_count": 267
+   "unidentified_count": 107,
+   "total_count": 269
   },
   "Revolution": {
    "unidentified_lowest_price": 540016,
@@ -214,7 +214,7 @@
    "unidentified_average_p50_ema_price": 265577.07,
    "average_p50_ema_price": 128759.77,
    "unidentified_count": 89,
-   "total_count": 305
+   "total_count": 306
   },
   "Spring": {
    "unidentified_lowest_price": 673077,
@@ -374,8 +374,8 @@
     "at": "2026-12-16T07:59:22Z"
    },
    "average_p50_ema_price": {
-    "value": 3044143.69,
-    "at": "2026-12-16T07:59:22Z"
+    "value": 3040253.81,
+    "at": "2026-12-16T08:46:07Z"
    }
   },
   "Ascendancy": {
@@ -520,8 +520,8 @@
     "at": "2026-12-16T07:59:22Z"
    },
    "average_p50_ema_price": {
-    "value": 598274.38,
-    "at": "2026-12-16T07:59:22Z"
+    "value": 596165.01,
+    "at": "2026-12-16T08:46:07Z"
    }
   },
   "Dawnbreak": {
@@ -728,8 +728,8 @@
     "at": "2026-11-29T20:46:58Z"
    },
    "average_p50_ema_price": {
-    "value": 1104979.31,
-    "at": "2026-12-16T07:59:22Z"
+    "value": 1106450.81,
+    "at": "2026-12-16T08:46:07Z"
    }
   },
   "Grimtrap": {
@@ -818,8 +818,8 @@
     "at": "2026-12-16T07:59:22Z"
    },
    "average_p50_ema_price": {
-    "value": 381384.24,
-    "at": "2026-12-16T07:59:22Z"
+    "value": 381620.86,
+    "at": "2026-12-16T08:46:07Z"
    }
   },
   "Idol": {
@@ -1008,8 +1008,8 @@
     "at": "2026-12-09T11:51:14Z"
    },
    "average_p50_ema_price": {
-    "value": 653239.09,
-    "at": "2026-12-16T07:59:22Z"
+    "value": 653465.09,
+    "at": "2026-12-16T08:46:07Z"
    }
   },
   "Pink Ward": {
@@ -1050,8 +1050,8 @@
     "at": "2026-12-03T01:02:12Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 631085.57,
-    "at": "2026-12-15T14:18:08Z"
+    "value": 628981.57,
+    "at": "2026-12-16T08:46:07Z"
    },
    "average_p50_ema_price": {
     "value": 406552.22,
