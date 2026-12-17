@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:23:36Z",
+ "updated_at": "2026-12-17T07:08:58Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Apocalypse": {
@@ -14,17 +14,17 @@
    "unidentified_lowest_price": 1030000,
    "lowest_price": 270008,
    "unidentified_average_p50_ema_price": 1349397.12,
-   "average_p50_ema_price": 3040253.81,
+   "average_p50_ema_price": 3036363.94,
    "unidentified_count": 146,
-   "total_count": 450
+   "total_count": 451
   },
   "Ascendancy": {
    "unidentified_lowest_price": 894566,
    "lowest_price": 105000,
    "unidentified_average_p50_ema_price": 1385181.56,
    "average_p50_ema_price": 1282591.15,
-   "unidentified_count": 178,
-   "total_count": 664
+   "unidentified_count": 179,
+   "total_count": 665
   },
   "Az": {
    "unidentified_lowest_price": 253132,
@@ -190,7 +190,7 @@
    "lowest_price": 1155000,
    "average_p50_ema_price": 1448987.2,
    "unidentified_count": 0,
-   "total_count": 734
+   "total_count": 738
   },
   "Quetzalcoatl": {
    "unidentified_lowest_price": 315000,
@@ -212,9 +212,9 @@
    "unidentified_lowest_price": 84000,
    "lowest_price": 15750,
    "unidentified_average_p50_ema_price": 247513.82,
-   "average_p50_ema_price": 128074.52,
+   "average_p50_ema_price": 128003.77,
    "unidentified_count": 94,
-   "total_count": 330
+   "total_count": 334
   },
   "Spring": {
    "unidentified_lowest_price": 673077,
@@ -236,9 +236,9 @@
    "unidentified_lowest_price": 262144,
    "lowest_price": 1,
    "unidentified_average_p50_ema_price": 520560.52,
-   "average_p50_ema_price": 386042.59,
+   "average_p50_ema_price": 386028.46,
    "unidentified_count": 162,
-   "total_count": 451
+   "total_count": 454
   },
   "Toxoplasmosis": {
    "unidentified_lowest_price": 1215037,
@@ -374,8 +374,8 @@
     "at": "2026-12-17T06:23:36Z"
    },
    "average_p50_ema_price": {
-    "value": 3040253.81,
-    "at": "2026-12-17T00:53:15Z"
+    "value": 3036363.94,
+    "at": "2026-12-17T07:08:58Z"
    }
   },
   "Ascendancy": {
@@ -1162,8 +1162,8 @@
     "at": "2026-12-17T00:53:15Z"
    },
    "average_p50_ema_price": {
-    "value": 128074.52,
-    "at": "2026-12-17T06:23:36Z"
+    "value": 128003.77,
+    "at": "2026-12-17T07:08:58Z"
    }
   },
   "Spring": {
@@ -1248,8 +1248,8 @@
     "at": "2026-12-15T14:18:08Z"
    },
    "average_p50_ema_price": {
-    "value": 386042.59,
-    "at": "2026-12-17T06:23:36Z"
+    "value": 386028.46,
+    "at": "2026-12-17T07:08:58Z"
    },
    "unidentified_lowest_price": {
     "value": 262144,
