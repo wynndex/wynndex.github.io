@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:29:50Z",
+ "updated_at": "2026-12-18T20:29:05Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Aftershock": {
@@ -68,7 +68,7 @@
    "lowest_price": 770440,
    "average_p50_ema_price": 971870.65,
    "unidentified_count": 0,
-   "total_count": 2833
+   "total_count": 2834
   },
   "Crusade Sabatons": {
    "unidentified_lowest_price": 288400,
@@ -81,18 +81,18 @@
   "Discoverer": {
    "unidentified_lowest_price": 275251,
    "lowest_price": 12902,
-   "unidentified_average_p50_ema_price": 746569.77,
+   "unidentified_average_p50_ema_price": 745822.39,
    "average_p50_ema_price": 572633.31,
-   "unidentified_count": 114,
-   "total_count": 600
+   "unidentified_count": 116,
+   "total_count": 603
   },
   "Divzer": {
    "unidentified_lowest_price": 935853,
    "lowest_price": 236544,
-   "unidentified_average_p50_ema_price": 1181203.62,
+   "unidentified_average_p50_ema_price": 1181731.0,
    "average_p50_ema_price": 876100.06,
-   "unidentified_count": 51,
-   "total_count": 440
+   "unidentified_count": 52,
+   "total_count": 441
   },
   "Eschaton": {
    "unidentified_lowest_price": 364510,
@@ -120,9 +120,9 @@
   },
   "Green Ward": {
    "lowest_price": 810024,
-   "average_p50_ema_price": 1147552.61,
+   "average_p50_ema_price": 1148417.61,
    "unidentified_count": 0,
-   "total_count": 823
+   "total_count": 824
   },
   "Grimtrap": {
    "unidentified_lowest_price": 215040,
@@ -130,7 +130,7 @@
    "unidentified_average_p50_ema_price": 659408.43,
    "average_p50_ema_price": 218579.42,
    "unidentified_count": 117,
-   "total_count": 298
+   "total_count": 301
   },
   "Hadal": {
    "unidentified_lowest_price": 1156054,
@@ -145,8 +145,8 @@
    "lowest_price": 63283,
    "unidentified_average_p50_ema_price": 1546051.43,
    "average_p50_ema_price": 1664649.45,
-   "unidentified_count": 173,
-   "total_count": 931
+   "unidentified_count": 175,
+   "total_count": 934
   },
   "Hero": {
    "unidentified_lowest_price": 157500,
@@ -159,18 +159,18 @@
   "Idol": {
    "unidentified_lowest_price": 1134034,
    "lowest_price": 270008,
-   "unidentified_average_p50_ema_price": 1523960.51,
-   "average_p50_ema_price": 1275757.8,
-   "unidentified_count": 144,
-   "total_count": 778
+   "unidentified_average_p50_ema_price": 1521688.88,
+   "average_p50_ema_price": 1273152.67,
+   "unidentified_count": 148,
+   "total_count": 788
   },
   "Moontower": {
    "unidentified_lowest_price": 118128,
    "lowest_price": 25804,
    "unidentified_average_p50_ema_price": 234710.1,
-   "average_p50_ema_price": 130331.39,
+   "average_p50_ema_price": 130378.52,
    "unidentified_count": 127,
-   "total_count": 392
+   "total_count": 393
   },
   "Oblivion": {
    "unidentified_lowest_price": 405012,
@@ -182,15 +182,15 @@
   },
   "Orange Ward": {
    "lowest_price": 551050,
-   "average_p50_ema_price": 655377.92,
+   "average_p50_ema_price": 655362.54,
    "unidentified_count": 0,
-   "total_count": 804
+   "total_count": 806
   },
   "Pink Ward": {
    "lowest_price": 1155000,
    "average_p50_ema_price": 1451673.4,
    "unidentified_count": 0,
-   "total_count": 762
+   "total_count": 763
   },
   "Pure": {
    "unidentified_lowest_price": 351010,
@@ -204,9 +204,9 @@
    "unidentified_lowest_price": 42188,
    "lowest_price": 4218,
    "unidentified_average_p50_ema_price": 211325.78,
-   "average_p50_ema_price": 145021.54,
+   "average_p50_ema_price": 144911.29,
    "unidentified_count": 117,
-   "total_count": 488
+   "total_count": 489
   },
   "Revenant": {
    "unidentified_lowest_price": 189849,
@@ -238,7 +238,7 @@
    "unidentified_average_p50_ema_price": 640928.28,
    "average_p50_ema_price": 482827.37,
    "unidentified_count": 95,
-   "total_count": 518
+   "total_count": 520
   },
   "Thrundacrack": {
    "unidentified_lowest_price": 262144,
@@ -254,15 +254,15 @@
    "unidentified_average_p50_ema_price": 479157.86,
    "average_p50_ema_price": 316702.57,
    "unidentified_count": 75,
-   "total_count": 223
+   "total_count": 224
   },
   "Vengeance": {
-   "unidentified_lowest_price": 249446,
+   "unidentified_lowest_price": 244695,
    "lowest_price": 21094,
    "unidentified_average_p50_ema_price": 441613.73,
-   "average_p50_ema_price": 298347.25,
-   "unidentified_count": 82,
-   "total_count": 302
+   "average_p50_ema_price": 298170.88,
+   "unidentified_count": 83,
+   "total_count": 304
   },
   "Warp": {
    "unidentified_lowest_price": 2683699,
@@ -568,8 +568,8 @@
     "at": "2026-12-15T14:18:08Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 746569.77,
-    "at": "2026-12-18T05:45:57Z"
+    "value": 745822.39,
+    "at": "2026-12-18T20:29:05Z"
    },
    "average_p50_ema_price": {
     "value": 572633.31,
@@ -586,8 +586,8 @@
     "at": "2026-12-18T19:29:50Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 1181203.62,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 1181731.0,
+    "at": "2026-12-18T20:29:05Z"
    },
    "average_p50_ema_price": {
     "value": 876100.06,
@@ -762,8 +762,8 @@
     "at": "2026-11-29T20:46:58Z"
    },
    "average_p50_ema_price": {
-    "value": 1147552.61,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 1148417.61,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Grimtrap": {
@@ -866,12 +866,12 @@
     "at": "2026-12-05T23:09:28Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 1523960.51,
-    "at": "2026-12-18T17:39:48Z"
+    "value": 1521688.88,
+    "at": "2026-12-18T20:29:05Z"
    },
    "average_p50_ema_price": {
-    "value": 1275757.8,
-    "at": "2026-12-18T17:39:48Z"
+    "value": 1273152.67,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Ignis": {
@@ -978,8 +978,8 @@
     "at": "2026-12-18T17:39:48Z"
    },
    "average_p50_ema_price": {
-    "value": 130331.39,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 130378.52,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Nirvana": {
@@ -1042,8 +1042,8 @@
     "at": "2026-12-09T11:51:14Z"
    },
    "average_p50_ema_price": {
-    "value": 655377.92,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 655362.54,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Pink Ward": {
@@ -1124,8 +1124,8 @@
     "at": "2026-12-18T19:29:50Z"
    },
    "average_p50_ema_price": {
-    "value": 145021.54,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 144911.29,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Revenant": {
@@ -1346,8 +1346,8 @@
   },
   "Vengeance": {
    "unidentified_lowest_price": {
-    "value": 249446,
-    "at": "2026-12-13T13:13:53Z"
+    "value": 244695,
+    "at": "2026-12-18T20:29:05Z"
    },
    "lowest_price": {
     "value": 21094,
@@ -1358,8 +1358,8 @@
     "at": "2026-12-18T05:06:46Z"
    },
    "average_p50_ema_price": {
-    "value": 298347.25,
-    "at": "2026-12-18T17:39:48Z"
+    "value": 298170.88,
+    "at": "2026-12-18T20:29:05Z"
    }
   },
   "Warchief": {
