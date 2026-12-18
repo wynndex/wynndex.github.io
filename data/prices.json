@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:52:08Z",
+ "updated_at": "2026-12-18T22:18:09Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Aftershock": {
@@ -32,7 +32,7 @@
    "unidentified_average_p50_ema_price": 1347545.0,
    "average_p50_ema_price": 2655743.21,
    "unidentified_count": 153,
-   "total_count": 476
+   "total_count": 477
   },
   "Az": {
    "unidentified_lowest_price": 253132,
@@ -62,13 +62,13 @@
    "lowest_price": 550502,
    "average_p50_ema_price": 723594.79,
    "unidentified_count": 0,
-   "total_count": 1454
+   "total_count": 1463
   },
   "Corkian Simulator": {
    "lowest_price": 770440,
    "average_p50_ema_price": 971870.65,
    "unidentified_count": 0,
-   "total_count": 2846
+   "total_count": 2847
   },
   "Crusade Sabatons": {
    "unidentified_lowest_price": 288400,
@@ -82,9 +82,9 @@
    "unidentified_lowest_price": 275251,
    "lowest_price": 12902,
    "unidentified_average_p50_ema_price": 745680.77,
-   "average_p50_ema_price": 572633.31,
+   "average_p50_ema_price": 572012.18,
    "unidentified_count": 117,
-   "total_count": 606
+   "total_count": 607
   },
   "Divzer": {
    "unidentified_lowest_price": 935853,
@@ -128,9 +128,9 @@
    "unidentified_lowest_price": 215040,
    "lowest_price": 4300,
    "unidentified_average_p50_ema_price": 659408.43,
-   "average_p50_ema_price": 218579.42,
+   "average_p50_ema_price": 219261.92,
    "unidentified_count": 117,
-   "total_count": 301
+   "total_count": 303
   },
   "Hadal": {
    "unidentified_lowest_price": 1156054,
@@ -204,17 +204,17 @@
    "unidentified_lowest_price": 42188,
    "lowest_price": 4218,
    "unidentified_average_p50_ema_price": 211325.78,
-   "average_p50_ema_price": 145021.54,
+   "average_p50_ema_price": 144911.29,
    "unidentified_count": 117,
-   "total_count": 490
+   "total_count": 491
   },
   "Revenant": {
    "unidentified_lowest_price": 189849,
    "lowest_price": 12656,
    "unidentified_average_p50_ema_price": 406649.65,
-   "average_p50_ema_price": 282634.57,
+   "average_p50_ema_price": 282618.32,
    "unidentified_count": 126,
-   "total_count": 580
+   "total_count": 581
   },
   "Singularity": {
    "unidentified_lowest_price": 1109279,
@@ -254,7 +254,7 @@
    "unidentified_average_p50_ema_price": 479157.86,
    "average_p50_ema_price": 316702.57,
    "unidentified_count": 75,
-   "total_count": 224
+   "total_count": 225
   },
   "Vengeance": {
    "unidentified_lowest_price": 233100,
@@ -572,8 +572,8 @@
     "at": "2026-12-18T21:52:08Z"
    },
    "average_p50_ema_price": {
-    "value": 572633.31,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 572012.18,
+    "at": "2026-12-18T22:18:09Z"
    }
   },
   "Divzer": {
@@ -780,8 +780,8 @@
     "at": "2026-12-18T19:29:50Z"
    },
    "average_p50_ema_price": {
-    "value": 218579.42,
-    "at": "2026-12-18T19:29:50Z"
+    "value": 219261.92,
+    "at": "2026-12-18T22:18:09Z"
    }
   },
   "Guardian": {
@@ -1124,8 +1124,8 @@
     "at": "2026-12-18T19:29:50Z"
    },
    "average_p50_ema_price": {
-    "value": 145021.54,
-    "at": "2026-12-18T21:52:08Z"
+    "value": 144911.29,
+    "at": "2026-12-18T22:18:09Z"
    }
   },
   "Revenant": {
@@ -1142,8 +1142,8 @@
     "at": "2026-12-18T19:29:50Z"
    },
    "average_p50_ema_price": {
-    "value": 282634.57,
-    "at": "2026-12-18T21:52:08Z"
+    "value": 282618.32,
+    "at": "2026-12-18T22:18:09Z"
    }
   },
   "Revolution": {
