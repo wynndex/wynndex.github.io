@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T21:35:30Z",
+ "updated_at": "2026-12-19T22:01:07Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Aftershock": {
@@ -32,7 +32,7 @@
    "unidentified_average_p50_ema_price": 1343396.12,
    "average_p50_ema_price": 2663522.96,
    "unidentified_count": 162,
-   "total_count": 493
+   "total_count": 494
   },
   "Az": {
    "unidentified_lowest_price": 253132,
@@ -48,7 +48,7 @@
    "unidentified_average_p50_ema_price": 2052843.08,
    "average_p50_ema_price": 1570935.09,
    "unidentified_count": 132,
-   "total_count": 436
+   "total_count": 437
   },
   "Collapse": {
    "unidentified_lowest_price": 123600,
@@ -62,7 +62,7 @@
    "lowest_price": 550502,
    "average_p50_ema_price": 723594.79,
    "unidentified_count": 0,
-   "total_count": 1608
+   "total_count": 1620
   },
   "Corkian Simulator": {
    "lowest_price": 770440,
@@ -74,9 +74,9 @@
    "unidentified_lowest_price": 105000,
    "lowest_price": 31500,
    "unidentified_average_p50_ema_price": 658544.18,
-   "average_p50_ema_price": 567324.22,
+   "average_p50_ema_price": 565849.72,
    "unidentified_count": 237,
-   "total_count": 599
+   "total_count": 601
   },
   "Discoverer": {
    "unidentified_lowest_price": 275251,
@@ -146,7 +146,7 @@
    "unidentified_average_p50_ema_price": 1535237.93,
    "average_p50_ema_price": 1657890.95,
    "unidentified_count": 212,
-   "total_count": 999
+   "total_count": 1000
   },
   "Hero": {
    "unidentified_lowest_price": 157500,
@@ -170,7 +170,7 @@
    "unidentified_average_p50_ema_price": 233660.47,
    "average_p50_ema_price": 130425.64,
    "unidentified_count": 132,
-   "total_count": 406
+   "total_count": 407
   },
   "Oblivion": {
    "unidentified_lowest_price": 405012,
@@ -188,9 +188,9 @@
   },
   "Pink Ward": {
    "lowest_price": 1128748,
-   "average_p50_ema_price": 1448007.4,
+   "average_p50_ema_price": 1447240.4,
    "unidentified_count": 0,
-   "total_count": 799
+   "total_count": 801
   },
   "Pure": {
    "unidentified_lowest_price": 351010,
@@ -536,8 +536,8 @@
     "at": "2026-12-19T21:35:30Z"
    },
    "average_p50_ema_price": {
-    "value": 567324.22,
-    "at": "2026-12-19T21:35:30Z"
+    "value": 565849.72,
+    "at": "2026-12-19T22:01:07Z"
    }
   },
   "Dawnbreak": {
@@ -1052,8 +1052,8 @@
     "at": "2026-12-19T12:39:22Z"
    },
    "average_p50_ema_price": {
-    "value": 1448007.4,
-    "at": "2026-12-19T21:35:30Z"
+    "value": 1447240.4,
+    "at": "2026-12-19T22:01:07Z"
    }
   },
   "Pure": {
