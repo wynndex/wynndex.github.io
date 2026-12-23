@@ -1,247 +1,247 @@
 {
- "updated_at": "2026-12-23T17:11:53Z",
+ "updated_at": "2026-12-23T22:50:04Z",
  "source": "https://wynnventory.com/api/v2",
  "items": {
   "Aftershock": {
    "unidentified_lowest_price": 168755,
    "lowest_price": 94617,
    "unidentified_average_p50_ema_price": 229107.33,
-   "average_p50_ema_price": 197963.29,
+   "average_p50_ema_price": 198067.29,
    "unidentified_count": 8,
-   "total_count": 29
+   "total_count": 30
   },
   "Alkatraz": {
    "unidentified_lowest_price": 412876,
    "lowest_price": 172032,
    "unidentified_average_p50_ema_price": 803031.46,
    "average_p50_ema_price": 560644.54,
-   "unidentified_count": 15,
-   "total_count": 111
+   "unidentified_count": 16,
+   "total_count": 119
   },
   "Archangel": {
    "unidentified_lowest_price": 354385,
    "lowest_price": 152250,
    "unidentified_average_p50_ema_price": 495271.55,
-   "average_p50_ema_price": 222276.38,
+   "average_p50_ema_price": 218557.62,
    "unidentified_count": 5,
-   "total_count": 18
+   "total_count": 19
   },
   "Architect": {
    "unidentified_lowest_price": 945029,
    "lowest_price": 270008,
    "unidentified_average_p50_ema_price": 1329392.11,
-   "average_p50_ema_price": 2322986.78,
+   "average_p50_ema_price": 2303604.4,
    "unidentified_count": 39,
-   "total_count": 97
+   "total_count": 103
   },
   "Az": {
    "unidentified_lowest_price": 430325,
-   "lowest_price": 179999,
+   "lowest_price": 149999,
    "unidentified_average_p50_ema_price": 530990.55,
-   "average_p50_ema_price": 491524.53,
+   "average_p50_ema_price": 487815.78,
    "unidentified_count": 7,
-   "total_count": 30
+   "total_count": 34
   },
   "Cataclysm": {
    "lowest_price": 1048576,
    "unidentified_average_p50_ema_price": 2034825.22,
-   "average_p50_ema_price": 1599395.46,
+   "average_p50_ema_price": 1576130.21,
    "unidentified_count": 0,
-   "total_count": 40,
+   "total_count": 42,
    "unidentified_lowest_price": 1966080,
    "stale": {
     "unidentified_lowest_price": "2026-12-22T21:24:14Z"
    }
   },
   "Collapse": {
-   "unidentified_lowest_price": 185629,
+   "unidentified_lowest_price": 168755,
    "lowest_price": 84377,
    "unidentified_average_p50_ema_price": 201933.57,
    "average_p50_ema_price": 215433.29,
-   "unidentified_count": 7,
-   "total_count": 64
+   "unidentified_count": 9,
+   "total_count": 67
   },
   "Corkian Insulator": {
    "lowest_price": 648019,
    "average_p50_ema_price": 721586.7,
    "unidentified_count": 0,
-   "total_count": 190
+   "total_count": 209
   },
   "Corkian Simulator": {
    "lowest_price": 844600,
-   "average_p50_ema_price": 967101.49,
+   "average_p50_ema_price": 964911.99,
    "unidentified_count": 0,
-   "total_count": 75
+   "total_count": 92
   },
   "Crusade Sabatons": {
    "unidentified_lowest_price": 405012,
-   "lowest_price": 193536,
+   "lowest_price": 135004,
    "unidentified_average_p50_ema_price": 588474.41,
-   "average_p50_ema_price": 564484.6,
+   "average_p50_ema_price": 595671.72,
    "unidentified_count": 16,
-   "total_count": 86
+   "total_count": 96
   },
   "Discoverer": {
-   "unidentified_lowest_price": 672000,
-   "lowest_price": 47250,
-   "unidentified_average_p50_ema_price": 707163.84,
-   "average_p50_ema_price": 572503.58,
-   "unidentified_count": 13,
-   "total_count": 96
+   "unidentified_lowest_price": 624394,
+   "lowest_price": 45056,
+   "unidentified_average_p50_ema_price": 705334.09,
+   "average_p50_ema_price": 571450.08,
+   "unidentified_count": 24,
+   "total_count": 114
   },
   "Divzer": {
    "unidentified_lowest_price": 759110,
    "lowest_price": 129024,
-   "unidentified_average_p50_ema_price": 971015.64,
+   "unidentified_average_p50_ema_price": 968578.64,
    "average_p50_ema_price": 877313.76,
-   "unidentified_count": 15,
-   "total_count": 97
+   "unidentified_count": 17,
+   "total_count": 99
   },
   "Eschaton": {
-   "unidentified_lowest_price": 484100,
+   "unidentified_lowest_price": 442900,
    "lowest_price": 72100,
-   "unidentified_average_p50_ema_price": 633707.04,
+   "unidentified_average_p50_ema_price": 606678.79,
    "average_p50_ema_price": 381450.96,
-   "unidentified_count": 13,
-   "total_count": 52
+   "unidentified_count": 19,
+   "total_count": 59
   },
   "Fantasia": {
    "unidentified_lowest_price": 1091800,
-   "lowest_price": 405012,
-   "unidentified_average_p50_ema_price": 1305978.19,
+   "lowest_price": 399000,
+   "unidentified_average_p50_ema_price": 1310806.06,
    "average_p50_ema_price": 1048840.86,
-   "unidentified_count": 10,
-   "total_count": 67
+   "unidentified_count": 12,
+   "total_count": 75
   },
   "Fatal": {
-   "unidentified_lowest_price": 561111,
+   "unidentified_lowest_price": 480952,
    "lowest_price": 43008,
-   "unidentified_average_p50_ema_price": 546319.49,
-   "average_p50_ema_price": 283501.03,
-   "unidentified_count": 11,
-   "total_count": 75
+   "unidentified_average_p50_ema_price": 516287.74,
+   "average_p50_ema_price": 282826.03,
+   "unidentified_count": 21,
+   "total_count": 86
   },
   "Green Ward": {
-   "lowest_price": 1020968,
-   "average_p50_ema_price": 1189097.07,
+   "lowest_price": 1011712,
+   "average_p50_ema_price": 1183823.44,
    "unidentified_count": 0,
-   "total_count": 75
+   "total_count": 82
   },
   "Grimtrap": {
    "unidentified_lowest_price": 303332,
    "lowest_price": 42188,
    "unidentified_average_p50_ema_price": 706283.57,
-   "average_p50_ema_price": 175797.77,
+   "average_p50_ema_price": 177168.77,
    "unidentified_count": 51,
-   "total_count": 102
+   "total_count": 104
   },
   "Hadal": {
    "unidentified_lowest_price": 1620049,
-   "lowest_price": 528998,
+   "lowest_price": 126566,
    "unidentified_average_p50_ema_price": 1714274.97,
-   "average_p50_ema_price": 1155413.4,
+   "average_p50_ema_price": 1148030.4,
    "unidentified_count": 13,
-   "total_count": 76
+   "total_count": 94
   },
   "Halcyon": {
    "unidentified_lowest_price": 1080033,
    "lowest_price": 101253,
    "unidentified_average_p50_ema_price": 1383679.72,
-   "average_p50_ema_price": 1358385.14,
-   "unidentified_count": 27,
-   "total_count": 144
+   "average_p50_ema_price": 1344850.39,
+   "unidentified_count": 28,
+   "total_count": 160
   },
   "Hero": {
-   "unidentified_lowest_price": 429515,
+   "unidentified_lowest_price": 421333,
    "lowest_price": 177192,
-   "unidentified_average_p50_ema_price": 557598.84,
-   "average_p50_ema_price": 415639.53,
-   "unidentified_count": 15,
-   "total_count": 86
+   "unidentified_average_p50_ema_price": 556288.09,
+   "average_p50_ema_price": 414597.28,
+   "unidentified_count": 16,
+   "total_count": 95
   },
   "Idol": {
    "unidentified_lowest_price": 1071200,
    "lowest_price": 550502,
    "unidentified_average_p50_ema_price": 1424015.9,
-   "average_p50_ema_price": 1361446.2,
+   "average_p50_ema_price": 1358070.95,
    "unidentified_count": 49,
-   "total_count": 178
+   "total_count": 186
   },
   "Moontower": {
    "unidentified_lowest_price": 130810,
    "lowest_price": 43008,
    "unidentified_average_p50_ema_price": 260914.11,
-   "average_p50_ema_price": 146736.17,
+   "average_p50_ema_price": 146867.79,
    "unidentified_count": 37,
-   "total_count": 89
+   "total_count": 91
   },
   "Oblivion": {
-   "unidentified_lowest_price": 675221,
+   "unidentified_lowest_price": 599998,
    "lowest_price": 47308,
    "unidentified_average_p50_ema_price": 977068.32,
-   "average_p50_ema_price": 585528.2,
-   "unidentified_count": 37,
-   "total_count": 99
+   "average_p50_ema_price": 585052.45,
+   "unidentified_count": 40,
+   "total_count": 104
   },
   "Orange Ward": {
    "lowest_price": 540016,
-   "average_p50_ema_price": 704218.11,
+   "average_p50_ema_price": 671593.61,
    "unidentified_count": 0,
-   "total_count": 87
+   "total_count": 97
   },
   "Pink Ward": {
    "lowest_price": 1215037,
-   "average_p50_ema_price": 1402065.03,
+   "average_p50_ema_price": 1395183.03,
    "unidentified_count": 0,
-   "total_count": 75
+   "total_count": 83
   },
   "Pure": {
-   "unidentified_lowest_price": 945000,
+   "unidentified_lowest_price": 825753,
    "lowest_price": 270008,
    "unidentified_average_p50_ema_price": 1114126.21,
-   "average_p50_ema_price": 1083909.96,
-   "unidentified_count": 9,
-   "total_count": 42
+   "average_p50_ema_price": 1086726.96,
+   "unidentified_count": 11,
+   "total_count": 46
   },
   "Resurgence": {
    "unidentified_lowest_price": 64512,
    "lowest_price": 17203,
    "unidentified_average_p50_ema_price": 245766.45,
-   "average_p50_ema_price": 173060.97,
+   "average_p50_ema_price": 175985.35,
    "unidentified_count": 36,
-   "total_count": 122
+   "total_count": 132
   },
   "Revenant": {
    "unidentified_lowest_price": 412000,
    "lowest_price": 21094,
-   "unidentified_average_p50_ema_price": 468968.39,
-   "average_p50_ema_price": 310216.15,
-   "unidentified_count": 8,
-   "total_count": 94
+   "unidentified_average_p50_ema_price": 465841.39,
+   "average_p50_ema_price": 297927.15,
+   "unidentified_count": 9,
+   "total_count": 108
   },
   "Singularity": {
    "unidentified_lowest_price": 1156054,
    "lowest_price": 688128,
-   "unidentified_average_p50_ema_price": 1522949.1,
-   "average_p50_ema_price": 1573379.77,
-   "unidentified_count": 27,
-   "total_count": 80
+   "unidentified_average_p50_ema_price": 1511097.1,
+   "average_p50_ema_price": 1562117.52,
+   "unidentified_count": 31,
+   "total_count": 96
   },
   "Spring": {
    "unidentified_lowest_price": 708771,
    "lowest_price": 367500,
    "unidentified_average_p50_ema_price": 981068.49,
-   "average_p50_ema_price": 842633.88,
+   "average_p50_ema_price": 855070.63,
    "unidentified_count": 15,
-   "total_count": 42
+   "total_count": 46
   },
   "Stardew": {
    "unidentified_lowest_price": 473431,
    "lowest_price": 84377,
-   "unidentified_average_p50_ema_price": 593580.09,
-   "average_p50_ema_price": 519673.46,
-   "unidentified_count": 13,
-   "total_count": 100
+   "unidentified_average_p50_ema_price": 594871.71,
+   "average_p50_ema_price": 517716.96,
+   "unidentified_count": 14,
+   "total_count": 102
   },
   "Thrundacrack": {
    "unidentified_lowest_price": 312197,
@@ -249,7 +249,7 @@
    "unidentified_average_p50_ema_price": 533860.17,
    "average_p50_ema_price": 378003.73,
    "unidentified_count": 28,
-   "total_count": 92
+   "total_count": 95
   },
   "Transfiguration": {
    "unidentified_lowest_price": 210944,
@@ -257,31 +257,31 @@
    "unidentified_average_p50_ema_price": 342388.2,
    "average_p50_ema_price": 457142.89,
    "unidentified_count": 12,
-   "total_count": 48
+   "total_count": 49
   },
   "Vengeance": {
    "unidentified_lowest_price": 268904,
-   "lowest_price": 38850,
-   "unidentified_average_p50_ema_price": 386731.12,
+   "lowest_price": 37800,
+   "unidentified_average_p50_ema_price": 375507.87,
    "average_p50_ema_price": 282663.09,
-   "unidentified_count": 12,
-   "total_count": 75
+   "unidentified_count": 17,
+   "total_count": 84
   },
   "Warp": {
-   "unidentified_lowest_price": 2430074,
+   "unidentified_lowest_price": 2395545,
    "lowest_price": 687750,
-   "unidentified_average_p50_ema_price": 2793740.96,
-   "average_p50_ema_price": 2014986.24,
-   "unidentified_count": 30,
-   "total_count": 168
+   "unidentified_average_p50_ema_price": 2784472.58,
+   "average_p50_ema_price": 2032600.99,
+   "unidentified_count": 41,
+   "total_count": 189
   },
   "Weathered": {
    "unidentified_lowest_price": 868761,
    "lowest_price": 270950,
    "unidentified_average_p50_ema_price": 921986.74,
-   "average_p50_ema_price": 867151.46,
+   "average_p50_ema_price": 860270.21,
    "unidentified_count": 7,
-   "total_count": 59
+   "total_count": 62
   }
  },
  "last_seen": {
@@ -317,8 +317,8 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "average_p50_ema_price": {
-    "value": 197963.29,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 198067.29,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Alkatraz": {
@@ -371,8 +371,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 222276.38,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 218557.62,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Architect": {
@@ -389,8 +389,8 @@
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 2322986.78,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 2303604.4,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Ascendancy": {
@@ -417,16 +417,16 @@
     "at": "2026-12-23T14:12:40Z"
    },
    "lowest_price": {
-    "value": 179999,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 149999,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
     "value": 530990.55,
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 491524.53,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 487815.78,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Boreal": {
@@ -461,8 +461,8 @@
     "at": "2026-12-22T21:24:14Z"
    },
    "average_p50_ema_price": {
-    "value": 1599395.46,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1576130.21,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Collapse": {
@@ -479,8 +479,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "unidentified_lowest_price": {
-    "value": 185629,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 168755,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Convergence": {
@@ -517,8 +517,8 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "average_p50_ema_price": {
-    "value": 967101.49,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 964911.99,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Crusade Sabatons": {
@@ -527,16 +527,16 @@
     "at": "2026-12-23T02:10:45Z"
    },
    "lowest_price": {
-    "value": 193536,
-    "at": "2026-12-23T06:24:20Z"
+    "value": 135004,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
     "value": 588474.41,
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 564484.6,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 595671.72,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Dawnbreak": {
@@ -559,20 +559,20 @@
   },
   "Discoverer": {
    "unidentified_lowest_price": {
-    "value": 672000,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 624394,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
-    "value": 47250,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 45056,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 707163.84,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 705334.09,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 572503.58,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 571450.08,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Divzer": {
@@ -585,8 +585,8 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 971015.64,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 968578.64,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
     "value": 877313.76,
@@ -613,16 +613,16 @@
   },
   "Eschaton": {
    "unidentified_lowest_price": {
-    "value": 484100,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 442900,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
     "value": 72100,
     "at": "2026-12-23T09:50:02Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 633707.04,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 606678.79,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
     "value": 381450.96,
@@ -635,12 +635,12 @@
     "at": "2026-12-23T09:50:02Z"
    },
    "lowest_price": {
-    "value": 405012,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 399000,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 1305978.19,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1310806.06,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
     "value": 1048840.86,
@@ -649,20 +649,20 @@
   },
   "Fatal": {
    "unidentified_lowest_price": {
-    "value": 561111,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 480952,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
     "value": 43008,
     "at": "2026-12-23T17:11:53Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 546319.49,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 516287.74,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 283501.03,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 282826.03,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Fate": {
@@ -757,12 +757,12 @@
   },
   "Green Ward": {
    "lowest_price": {
-    "value": 1020968,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 1011712,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 1189097.07,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1183823.44,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Grimtrap": {
@@ -779,8 +779,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 175797.77,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 177168.77,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Guardian": {
@@ -807,16 +807,16 @@
     "at": "2026-12-23T02:10:45Z"
    },
    "lowest_price": {
-    "value": 528998,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 126566,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
     "value": 1714274.97,
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 1155413.4,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 1148030.4,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Halcyon": {
@@ -833,26 +833,26 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "average_p50_ema_price": {
-    "value": 1358385.14,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1344850.39,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Hero": {
    "unidentified_lowest_price": {
-    "value": 429515,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 421333,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
     "value": 177192,
     "at": "2026-12-23T09:50:02Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 557598.84,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 556288.09,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 415639.53,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 414597.28,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Idol": {
@@ -869,8 +869,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 1361446.2,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1358070.95,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Ignis": {
@@ -977,8 +977,8 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "average_p50_ema_price": {
-    "value": 146736.17,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 146867.79,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Nirvana": {
@@ -1019,8 +1019,8 @@
   },
   "Oblivion": {
    "unidentified_lowest_price": {
-    "value": 675221,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 599998,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
     "value": 47308,
@@ -1031,8 +1031,8 @@
     "at": "2026-12-23T17:11:53Z"
    },
    "average_p50_ema_price": {
-    "value": 585528.2,
-    "at": "2026-12-23T06:24:20Z"
+    "value": 585052.45,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Orange Ward": {
@@ -1041,8 +1041,8 @@
     "at": "2026-12-23T09:50:02Z"
    },
    "average_p50_ema_price": {
-    "value": 704218.11,
-    "at": "2026-12-23T06:24:20Z"
+    "value": 671593.61,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Pink Ward": {
@@ -1051,14 +1051,14 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 1402065.03,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1395183.03,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Pure": {
    "unidentified_lowest_price": {
-    "value": 945000,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 825753,
+    "at": "2026-12-23T22:50:04Z"
    },
    "lowest_price": {
     "value": 270008,
@@ -1069,8 +1069,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 1083909.96,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1086726.96,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Quetzalcoatl": {
@@ -1123,8 +1123,8 @@
     "at": "2026-12-23T09:50:02Z"
    },
    "average_p50_ema_price": {
-    "value": 173060.97,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 175985.35,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Revenant": {
@@ -1137,12 +1137,12 @@
     "at": "2026-12-22T07:29:47Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 468968.39,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 465841.39,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 310216.15,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 297927.15,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Revolution": {
@@ -1191,12 +1191,12 @@
     "at": "2026-12-23T02:10:45Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 1522949.1,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1511097.1,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 1573379.77,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 1562117.52,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Slayer": {
@@ -1231,8 +1231,8 @@
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 842633.88,
-    "at": "2026-12-23T14:12:40Z"
+    "value": 855070.63,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Stardew": {
@@ -1245,12 +1245,12 @@
     "at": "2026-12-22T07:29:47Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 593580.09,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 594871.71,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
-    "value": 519673.46,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 517716.96,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Stratiformis": {
@@ -1349,12 +1349,12 @@
     "at": "2026-12-23T09:50:02Z"
    },
    "lowest_price": {
-    "value": 38850,
-    "at": "2026-12-23T02:10:45Z"
+    "value": 37800,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 386731.12,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 375507.87,
+    "at": "2026-12-23T22:50:04Z"
    },
    "average_p50_ema_price": {
     "value": 282663.09,
@@ -1385,16 +1385,16 @@
     "at": "2026-12-23T14:12:40Z"
    },
    "average_p50_ema_price": {
-    "value": 2014986.24,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 2032600.99,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_lowest_price": {
-    "value": 2430074,
-    "at": "2026-12-23T09:50:02Z"
+    "value": 2395545,
+    "at": "2026-12-23T22:50:04Z"
    },
    "unidentified_average_p50_ema_price": {
-    "value": 2793740.96,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 2784472.58,
+    "at": "2026-12-23T22:50:04Z"
    }
   },
   "Weathered": {
@@ -1411,8 +1411,8 @@
     "at": "2026-12-23T06:24:20Z"
    },
    "average_p50_ema_price": {
-    "value": 867151.46,
-    "at": "2026-12-23T17:11:53Z"
+    "value": 860270.21,
+    "at": "2026-12-23T22:50:04Z"
    }
   }
  }
